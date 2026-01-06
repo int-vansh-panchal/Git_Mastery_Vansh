@@ -1,0 +1,3 @@
+Version: 1.0.0
+
+according to the semantic versioning MAJOR version is 1 because it's released for the first time and MINOR and PATCH are 0 because there were no versions before
